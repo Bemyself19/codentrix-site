@@ -10,8 +10,8 @@ import { stagger } from '../lib/motion'
 import '../components/products/products.css'
 
 const ICONS = {
-  medformPro: ['file', 'layers', 'scales', 'lock', 'pulse', 'globe', 'users'],
-  medformMarketing: ['chat', 'target', 'brain', 'pulse', 'file', 'globe']
+  medformClinical: ['file', 'layers', 'scales', 'lock', 'pulse', 'globe', 'users'],
+  medformInsights: ['chat', 'target', 'brain', 'pulse', 'file', 'globe']
 }
 
 /** Generic product page for the MedForm products (copy lives in i18n under products.<productKey>). */

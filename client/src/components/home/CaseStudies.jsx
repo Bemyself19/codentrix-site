@@ -9,8 +9,8 @@ import { revealClip, stagger } from '../../lib/motion'
 import './case-studies.css'
 
 const CASES = [
-  { id: '0', icon: 'pulse', accent: 'cyan', to: '/products/medform-pro' },
-  { id: '1', icon: 'layers', accent: 'violet', to: '/products/medform-marketing' }
+  { id: '0', icon: 'pulse', accent: 'cyan', to: '/products/medform-clinical' },
+  { id: '1', icon: 'layers', accent: 'violet', to: '/products/medform-insights' }
 ]
 
 /**
