@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 
 import SmoothScroll from './components/motion/SmoothScroll'
@@ -25,23 +25,35 @@ const ROUTES = [
   { path: '/services', element: <Services /> },
   { path: '/products', element: <Products /> },
   { path: '/products/sehatynet', element: <SehatyNet /> },
-  { path: '/products/medform-pro', element: <ProductDetail productKey="medformPro" /> },
-  { path: '/products/medform-marketing', element: <ProductDetail productKey="medformMarketing" /> },
+  { path: '/products/medform-clinical', element: <ProductDetail productKey="medformClinical" /> },
+  { path: '/products/medform-insights', element: <ProductDetail productKey="medformInsights" /> },
   { path: '/careers', element: <Careers /> },
   { path: '/contact', element: <Contact /> },
   { path: '/apply', element: <Apply /> },
   { path: '/privacy', element: <Privacy /> }
 ]
 
+// Old product URLs stay reachable: links already sent to clients keep working,
+// and the query string (?ref=…&utm_…) is carried over so attribution survives.
+const LEGACY_REDIRECTS = {
+  '/products/medform-pro': '/products/medform-clinical',
+  '/products/medform-marketing': '/products/medform-insights'
+}
+
 export default function App() {
   const location = useLocation()
 
   // One page view per route change; the beacon never sets a cookie.
   useEffect(() => {
-    track('page_view')
+    if (!LEGACY_REDIRECTS[location.pathname]) track('page_view')
   }, [location.pathname])
 
   useEffect(() => installClickTracking(), [])
+
+  const legacyTarget = LEGACY_REDIRECTS[location.pathname]
+  if (legacyTarget) {
+    return <Navigate to={{ pathname: legacyTarget, search: location.search, hash: location.hash }} replace />
+  }
 
   return (
     <SmoothScroll>

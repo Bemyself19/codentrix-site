@@ -14,7 +14,7 @@ const resources = {
         subtitle: 'Clinical and post-market studies, advisory and AI training for pharmaceutical companies and public-health institutions, and AI workflow automation for any organisation.',
         telehealth: {
           title: 'Healthcare Products',
-          lead: 'SehatyNet for telehealth, MedForm Pro for clinical studies and MedForm Marketing for post-market surveys.'
+          lead: 'SehatyNet for telehealth, MedForm Clinical for clinical studies and MedForm Insights for post-market surveys.'
         },
         primary: 'Speak with an expert',
         secondary: 'Explore services',
@@ -32,10 +32,10 @@ const resources = {
 
       about: {
         title: 'About Codentrix',
-        description: 'Codentrix is a Tunisian company that helps pharmaceutical companies, public-health institutions and other organisations run studies, build capability and apply AI. We build our own software, SehatyNet, MedForm Pro and MedForm Marketing, and bring the same practice to client work.',
+        description: 'Codentrix is a Tunisian company that helps pharmaceutical companies, public-health institutions and other organisations run studies, build capability and apply AI. We build our own software, SehatyNet, MedForm Clinical and MedForm Insights, and bring the same practice to client work.',
         expansion: {
           title: 'Our Products',
-          description: 'Codentrix builds software for regulated healthcare: SehatyNet for telehealth, MedForm Pro for clinical studies and MedForm Marketing for post-market surveys. We focus on solving real-world problems with precision and care.'
+          description: 'Codentrix builds software for regulated healthcare: SehatyNet for telehealth, MedForm Clinical for clinical studies and MedForm Insights for post-market surveys. We focus on solving real-world problems with precision and care.'
         },
         leadershipTitle: 'Leadership',
         leadershipLead: 'Our leadership team combines deep technical expertise in AI with strategic vision for healthcare transformation.',
@@ -91,7 +91,7 @@ const resources = {
             'Handover and team training.'
           ]
         },
-        band: { title: 'Prefer ready-made software?', lead: 'See SehatyNet, MedForm Pro and MedForm Marketing.', button: 'View products' }
+        band: { title: 'Prefer ready-made software?', lead: 'See SehatyNet, MedForm Clinical and MedForm Insights.', button: 'View products' }
       },
 
       products: {
@@ -102,8 +102,8 @@ const resources = {
           more: 'Learn more',
           cards: {
             sehatynet: { name: 'SehatyNet', kind: 'Telehealth platform', desc: 'Video consultations, e-prescriptions, appointments and medical records in one place.' },
-            medformPro: { name: 'MedForm Pro', kind: 'Clinical study data capture', desc: 'Electronic case report forms with randomisation, audit trail and statistical analysis.' },
-            medformMarketing: { name: 'MedForm Marketing', kind: 'Post-market surveys and physician research', desc: 'Design and run post-market surveys and market research with physicians, with AI-assisted insights.' }
+            medformClinical: { name: 'MedForm Clinical', kind: 'Clinical study data capture', desc: 'Electronic case report forms with randomisation, audit trail and statistical analysis.' },
+            medformInsights: { name: 'MedForm Insights', kind: 'Post-market surveys and physician research', desc: 'Design and run post-market surveys and market research with physicians, with AI-assisted insights.' }
           }
         },
         detail: {
@@ -114,8 +114,8 @@ const resources = {
           finalDescription: 'Contact us to schedule a demo.',
           finalButton: 'Get in Touch'
         },
-        medformPro: {
-          title: 'MedForm Pro',
+        medformClinical: {
+          title: 'MedForm Clinical',
           subtitle: 'Electronic data capture for clinical studies in Tunisia.',
           features: [
             { title: 'Protocol to eCRF', description: 'Upload a study protocol (.docx or .pdf) and AI drafts the questionnaire for you to review and edit.' },
@@ -127,8 +127,8 @@ const resources = {
             { title: 'Expert consensus (Delphi) studies', description: 'Run multi-round Delphi studies in the same platform. Experts stay anonymous, consensus is measured per question (median, IQR and percentage agreement), AI summarises open-ended answers between rounds, and a one-click DOCX report presents the findings.' }
           ]
         },
-        medformMarketing: {
-          title: 'MedForm Marketing',
+        medformInsights: {
+          title: 'MedForm Insights',
           subtitle: 'Post-market surveys and physician research, designed and analysed with AI.',
           features: [
             { title: 'From prompt to survey', description: 'Describe a post-market surveillance question and AI generates the study.' },
@@ -229,8 +229,8 @@ const resources = {
       },
 
       cases: {
-        0: { title: 'Clinical data capture, end to end', summary: 'A Tunisian pharmaceutical sponsor runs a live clinical study on MedForm Pro, our eCRF platform. Investigators enter data online, every change is audit-trailed, and statistical analysis is built in.' },
-        1: { title: 'Post-market feedback from physicians', summary: 'A pharmaceutical company collects structured post-market feedback from physicians with MedForm Marketing, with AI-assisted insights on the responses.' }
+        0: { title: 'Clinical data capture, end to end', summary: 'A Tunisian pharmaceutical sponsor runs a live clinical study on MedForm Clinical, our eCRF platform. Investigators enter data online, every change is audit-trailed, and statistical analysis is built in.' },
+        1: { title: 'Post-market feedback from physicians', summary: 'A pharmaceutical company collects structured post-market feedback from physicians with MedForm Insights, with AI-assisted insights on the responses.' }
       },
 
       careers: {
@@ -296,7 +296,7 @@ const resources = {
 
         intro: {
           heading: 'Who we are',
-          body: "Codentrix SARL (unique identifier 1919095L, registered office: 57 Avenue 02 Mars 1934, 2034 Ezzahra, Tunisia) builds clinical-trial and post-market software for healthcare and pharmaceutical clients. This policy covers the codentrix.io website. Our platforms — SehatyNet, MedForm Pro and MedForm Marketing — handle user data inside their own products, each with its own privacy notice and access controls."
+          body: "Codentrix SARL (unique identifier 1919095L, registered office: 57 Avenue 02 Mars 1934, 2034 Ezzahra, Tunisia) builds clinical-trial and post-market software for healthcare and pharmaceutical clients. This policy covers the codentrix.io website. Our platforms — SehatyNet, MedForm Clinical and MedForm Insights — handle user data inside their own products, each with its own privacy notice and access controls."
         },
 
         siteData: {
@@ -309,7 +309,7 @@ const resources = {
         products: {
           heading: 'Our platforms handle data separately',
           sehatynet: 'SehatyNet (telehealth) processes health and appointment data within the product, under its own privacy notice and with patient access controls.',
-          medform: 'MedForm Pro (eCRF) and MedForm Marketing (post-market surveys) process study and survey data on behalf of their sponsors and investigators, under each project\u2019s own agreements.'
+          medform: 'MedForm Clinical (eCRF) and MedForm Insights (post-market surveys) process study and survey data on behalf of their sponsors and investigators, under each project\u2019s own agreements.'
         },
 
         legal: {
@@ -344,7 +344,7 @@ const resources = {
         subtitle: 'Études cliniques et post-commercialisation, conseil et formation à l\'IA pour les entreprises pharmaceutiques et les institutions de santé publique, et automatisation des workflows par l\'IA pour toute organisation.',
         telehealth: {
           title: 'Produits de santé',
-          lead: 'SehatyNet pour la télésanté, MedForm Pro pour les études cliniques et MedForm Marketing pour les enquêtes post-commercialisation.'
+          lead: 'SehatyNet pour la télésanté, MedForm Clinical pour les études cliniques et MedForm Insights pour les enquêtes post-commercialisation.'
         },
         primary: 'Parler à un expert',
         secondary: 'Explorer les services',
@@ -362,10 +362,10 @@ const resources = {
 
       about: {
         title: 'À propos de Codentrix',
-        description: 'Codentrix est une entreprise tunisienne qui aide les entreprises pharmaceutiques, les institutions de santé publique et d\'autres organisations à mener des études, développer leurs compétences et appliquer l\'IA. Nous développons nos propres logiciels, SehatyNet, MedForm Pro et MedForm Marketing, et appliquons la même pratique aux missions clients.',
+        description: 'Codentrix est une entreprise tunisienne qui aide les entreprises pharmaceutiques, les institutions de santé publique et d\'autres organisations à mener des études, développer leurs compétences et appliquer l\'IA. Nous développons nos propres logiciels, SehatyNet, MedForm Clinical et MedForm Insights, et appliquons la même pratique aux missions clients.',
         expansion: {
           title: 'Nos produits',
-          description: 'Codentrix conçoit des logiciels pour la santé réglementée : SehatyNet pour la télésanté, MedForm Pro pour les études cliniques et MedForm Marketing pour les enquêtes post-commercialisation. Nous nous attachons à résoudre des problèmes concrets avec précision et rigueur.'
+          description: 'Codentrix conçoit des logiciels pour la santé réglementée : SehatyNet pour la télésanté, MedForm Clinical pour les études cliniques et MedForm Insights pour les enquêtes post-commercialisation. Nous nous attachons à résoudre des problèmes concrets avec précision et rigueur.'
         },
         leadershipTitle: 'Direction',
         leadershipLead: 'Notre équipe dirigeante combine une expertise technique approfondie en IA avec une vision stratégique pour la transformation de la santé.',
@@ -421,7 +421,7 @@ const resources = {
             'Transfert et formation des équipes.'
           ]
         },
-        band: { title: 'Vous préférez un logiciel prêt à l\'emploi ?', lead: 'Découvrez SehatyNet, MedForm Pro et MedForm Marketing.', button: 'Voir les produits' }
+        band: { title: 'Vous préférez un logiciel prêt à l\'emploi ?', lead: 'Découvrez SehatyNet, MedForm Clinical et MedForm Insights.', button: 'Voir les produits' }
       },
 
       products: {
@@ -432,8 +432,8 @@ const resources = {
           more: 'En savoir plus',
           cards: {
             sehatynet: { name: 'SehatyNet', kind: 'Plateforme de télésanté', desc: 'Consultations vidéo, e-prescriptions, rendez-vous et dossiers médicaux au même endroit.' },
-            medformPro: { name: 'MedForm Pro', kind: 'Collecte de données pour études cliniques', desc: 'Cahiers d\'observation électroniques avec randomisation, piste d\'audit et analyse statistique.' },
-            medformMarketing: { name: 'MedForm Marketing', kind: 'Enquêtes post-commercialisation et recherche auprès des médecins', desc: 'Concevez et menez des enquêtes post-commercialisation et des études de marché auprès des médecins, avec des analyses assistées par l\'IA.' }
+            medformClinical: { name: 'MedForm Clinical', kind: 'Collecte de données pour études cliniques', desc: 'Cahiers d\'observation électroniques avec randomisation, piste d\'audit et analyse statistique.' },
+            medformInsights: { name: 'MedForm Insights', kind: 'Enquêtes post-commercialisation et recherche auprès des médecins', desc: 'Concevez et menez des enquêtes post-commercialisation et des études de marché auprès des médecins, avec des analyses assistées par l\'IA.' }
           }
         },
         detail: {
@@ -444,8 +444,8 @@ const resources = {
           finalDescription: 'Contactez-nous pour planifier une démonstration.',
           finalButton: 'Nous contacter'
         },
-        medformPro: {
-          title: 'MedForm Pro',
+        medformClinical: {
+          title: 'MedForm Clinical',
           subtitle: 'La saisie électronique de données pour les études cliniques en Tunisie.',
           features: [
             { title: 'De la note de protocole à l\'eCRF', description: 'Téléversez un protocole d\'étude (.docx ou .pdf) : l\'IA rédige le questionnaire, que vous relisez et modifiez.' },
@@ -457,8 +457,8 @@ const resources = {
             { title: 'Études de consensus d\'experts (Delphi)', description: 'Menez des études Delphi en plusieurs tours dans la même plateforme. Les experts restent anonymes, le consensus est mesuré par question (médiane, écart interquartile et pourcentage d\'accord), l\'IA résume les réponses ouvertes entre les tours, et un rapport DOCX en un clic présente les conclusions.' }
           ]
         },
-        medformMarketing: {
-          title: 'MedForm Marketing',
+        medformInsights: {
+          title: 'MedForm Insights',
           subtitle: 'Enquêtes post-commercialisation et recherche auprès des médecins, conçues et analysées avec l\'IA.',
           features: [
             { title: 'Du brief à l\'enquête', description: 'Décrivez une question de surveillance post-commercialisation : l\'IA génère l\'étude.' },
@@ -559,8 +559,8 @@ const resources = {
       },
 
       cases: {
-        0: { title: 'La collecte de données cliniques, de bout en bout', summary: 'Un promoteur pharmaceutique tunisien conduit une étude clinique en cours sur MedForm Pro, notre plateforme eCRF. Les investigateurs saisissent les données en ligne, chaque modification est tracée, et l\'analyse statistique est intégrée.' },
-        1: { title: 'Le retour des médecins après la mise sur le marché', summary: 'Une entreprise pharmaceutique recueille des retours structurés de médecins après la mise sur le marché avec MedForm Marketing, avec des analyses assistées par l\'IA.' }
+        0: { title: 'La collecte de données cliniques, de bout en bout', summary: 'Un promoteur pharmaceutique tunisien conduit une étude clinique en cours sur MedForm Clinical, notre plateforme eCRF. Les investigateurs saisissent les données en ligne, chaque modification est tracée, et l\'analyse statistique est intégrée.' },
+        1: { title: 'Le retour des médecins après la mise sur le marché', summary: 'Une entreprise pharmaceutique recueille des retours structurés de médecins après la mise sur le marché avec MedForm Insights, avec des analyses assistées par l\'IA.' }
       },
 
       careers: {
@@ -626,7 +626,7 @@ const resources = {
 
         intro: {
           heading: 'Qui sommes-nous',
-          body: "Codentrix SARL (identifiant unique 1919095L, siège social : 57 Avenue 02 Mars 1934, 2034 Ezzahra, Tunisie) conçoit des logiciels d'essais cliniques et de pharmacovigilance pour ses clients de la santé. La présente politique couvre le site codentrix.io. Nos plateformes — SehatyNet, MedForm Pro et MedForm Marketing — traitent les données de leurs utilisateurs à l'intérieur de leurs produits respectifs, chacune avec sa propre notice de confidentialité et ses contrôles d'accès."
+          body: "Codentrix SARL (identifiant unique 1919095L, siège social : 57 Avenue 02 Mars 1934, 2034 Ezzahra, Tunisie) conçoit des logiciels d'essais cliniques et de pharmacovigilance pour ses clients de la santé. La présente politique couvre le site codentrix.io. Nos plateformes — SehatyNet, MedForm Clinical et MedForm Insights — traitent les données de leurs utilisateurs à l'intérieur de leurs produits respectifs, chacune avec sa propre notice de confidentialité et ses contrôles d'accès."
         },
 
         siteData: {
@@ -639,7 +639,7 @@ const resources = {
         products: {
           heading: 'Nos plateformes traitent les données séparément',
           sehatynet: 'SehatyNet (télésoins) traite les données de santé et de rendez-vous au sein même du produit, sous sa propre notice de confidentialité et avec des contrôles d\u2019accès patients.',
-          medform: 'MedForm Pro (eCRF) et MedForm Marketing (enquêtes post-enregistrement) traitent les données d\u2019études et d\u2019enquêtes pour le compte de leurs promoteurs et investigateurs, dans le cadre des accords propres à chaque projet.'
+          medform: 'MedForm Clinical (eCRF) et MedForm Insights (enquêtes post-commercialisation) traitent les données d\u2019études et d\u2019enquêtes pour le compte de leurs promoteurs et investigateurs, dans le cadre des accords propres à chaque projet.'
         },
 
         legal: {

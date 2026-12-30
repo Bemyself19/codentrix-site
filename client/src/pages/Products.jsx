@@ -11,8 +11,8 @@ import '../components/products/products.css'
 
 const PRODUCTS = [
   { key: 'sehatynet', to: '/products/sehatynet', icon: 'stethoscope' },
-  { key: 'medformPro', to: '/products/medform-pro', icon: 'file' },
-  { key: 'medformMarketing', to: '/products/medform-marketing', icon: 'chat' }
+  { key: 'medformClinical', to: '/products/medform-clinical', icon: 'file' },
+  { key: 'medformInsights', to: '/products/medform-insights', icon: 'chat' }
 ]
 
 export default function Products() {
